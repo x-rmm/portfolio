@@ -195,6 +195,11 @@ body > .row > .content-container > .grid-container > .project-box > .project-url
 body > .row > .content-container > .grid-container > .project-box > .project-url > a:hover {
   text-decoration: underline;
 }
+body > .row > .content-container > .grid-container > .project-box > .project-notice {
+  color: red;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
 body > .row > .content-container > .grid-container > .project-box > .project-tech-stacks {
   background-color: #cccccc;
   border-radius: 0.8rem;
